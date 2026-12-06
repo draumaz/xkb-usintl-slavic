@@ -1,8 +1,8 @@
 # Maintainer: emma
 pkgname=xkb-usintl-slavic
-pkgver=1.0
+pkgver=1.1
 pkgrel=1
-pkgdesc='XKB layout: English (US, intl., with dead keys) plus Polish letters and Central European dead keys'
+pkgdesc='XKB layout: English (US, intl., with dead keys) plus Polish and Serbo-Croatian letters and Central European dead keys'
 arch=('any')
 url='https://github.com/draumaz/xkb-usintl-slavic'
 license=('MIT')
@@ -11,8 +11,8 @@ provides=('xkb-uspl')
 conflicts=('xkb-uspl')
 replaces=('xkb-uspl')
 source=('usintl-slavic' 'evdev.xml')
-sha256sums=('90408678acf57b8df4e107fa6bc3ef90b1c554ca902f94cd3396c643014baff4'
-            '2d1ef2fe21bfb122e94d2082803f8e88046d8345e24f745ec04dfd68a1ee873f')
+sha256sums=('8e2457b6c05b822b88add57c9caf88921069c13861c077eca9750228d33a42c8'
+            '1f89dada920342ac78f2f144cf56873e85579471301bd9ea426a7bdeb9f0c37c')
 
 # Installed as a libxkbcommon "extension" tree, so no files owned by
 # xkeyboard-config are touched and upgrades never clobber it.

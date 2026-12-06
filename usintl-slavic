@@ -2,6 +2,7 @@
 // Polish letters sit where the Polish "programmer" layout puts them:
 //   AltGr+a ą  AltGr+c ć  AltGr+e ę  AltGr+l ł  AltGr+n ń
 //   AltGr+o ó  AltGr+s ś  AltGr+x ź  AltGr+z ż   (Shift+AltGr = capitals)
+// AltGr+d gives Serbo-Croatian đ/Đ (replacing us(intl)'s ð/Ð).
 // us(intl) symbols displaced by these are moved to free AltGr slots:
 //   AltGr+g ß/§  AltGr+h ©/¢  AltGr+v æ/Æ  AltGr+b ø/Ø
 //   AltGr+, ^ (dead)  AltGr+. ˇ (dead)  Shift+AltGr+. ˙ (dead)
@@ -21,6 +22,7 @@ xkb_symbols "basic" {
     key <AC02> { [ s, S, sacute,   Sacute   ] };
     key <AB02> { [ x, X, zacute,   Zacute   ] };
     key <AB01> { [ z, Z, zabovedot, Zabovedot ] };
+    key <AC03> { [ d, D, dstroke,  Dstroke  ] };
 
     key <AC05> { [ g, G, ssharp,   section  ] };
     key <AC06> { [ h, H, copyright, cent    ] };

@@ -1,8 +1,8 @@
 # xkb-usintl-slavic
 
 An XKB keyboard layout: **English (US, international, with dead keys)** with
-Polish letters on AltGr and the dead keys rearranged for Czech, Slovak and
-other Central European languages.
+Polish and Serbo-Croatian letters on AltGr and the dead keys rearranged for
+Czech, Slovak and other Central European languages.
 
 It is `us(intl)` with a few keys overridden. Everything not listed below
 behaves exactly as in `us(intl)`. That includes the apostrophe, quote, grave,
@@ -11,15 +11,17 @@ number row.
 
 ## Differences from us(intl)
 
-### Polish letters (AltGr)
+### Letters (AltGr)
 
-The Polish letters sit where the Polish "programmer" layout puts them.
-Shift+AltGr gives the capital.
+The Polish letters sit where the Polish "programmer" layout puts them, and
+Serbo-Croatian đ follows the same pattern on AltGr+`d`. Shift+AltGr gives the
+capital.
 
 | Key       | us(intl)      | This layout |
 |-----------|---------------|-------------|
 | AltGr+`a` | á Á           | **ą Ą**     |
 | AltGr+`c` | © ¢           | **ć Ć**     |
+| AltGr+`d` | ð Ð           | **đ Đ**     |
 | AltGr+`e` | é É           | **ę Ę**     |
 | AltGr+`l` | ø Ø           | **ł Ł**     |
 | AltGr+`n` | ñ Ñ           | **ń Ń**     |
@@ -63,8 +65,9 @@ keys:
 | á é       | `'` then the letter                           |
 | ñ         | `~` then `n`                                  |
 | ç Ç       | Shift+AltGr+`5` (dead cedilla) then `c` / `C` |
+| ð Ð       | not available                                 |
 | ·         | not available                                 |
-| dead stroke (đ, ħ, …) | not available                     |
+| dead stroke (ħ, ƶ, …) | not available                     |
 
 With a `en_US.UTF-8` locale, `'` then `c` gives **ć**, not ç. Use the dead
 cedilla for ç.
@@ -86,9 +89,8 @@ Dead keys are pressed and released, then followed by the letter.
 | cedilla   | Shift+AltGr+`5`                | ç ģ ķ ļ ņ         |
 | double acute | Shift+AltGr+`2`             | ő ű               |
 
-That covers Polish, Czech, Slovak, Slovenian, Lithuanian and Latvian.
-Croatian, Bosnian and Serbian Latin need đ, which this layout cannot type
-because the dead stroke was replaced by ź.
+Together with ć and đ on AltGr, that covers Polish, Czech, Slovak, Slovenian,
+Croatian, Bosnian, Serbian Latin, Montenegrin, Lithuanian and Latvian.
 
 ## Install
 
