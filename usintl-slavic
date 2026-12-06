@@ -2,10 +2,10 @@
 // Polish letters sit where the Polish "programmer" layout puts them:
 //   AltGr+a ą  AltGr+c ć  AltGr+e ę  AltGr+l ł  AltGr+n ń
 //   AltGr+o ó  AltGr+s ś  AltGr+x ź  AltGr+z ż   (Shift+AltGr = capitals)
-// AltGr+d gives Serbo-Croatian đ/Đ (replacing us(intl)'s ð/Ð).
+// AltGr+d gives Serbo-Croatian đ/Đ (us(intl)'s ð moves to Shift+AltGr+,).
 // us(intl) symbols displaced by these are moved to free AltGr slots:
 //   AltGr+g ß/§  AltGr+h ©/¢  AltGr+v æ/Æ  AltGr+b ø/Ø
-//   AltGr+, ^ (dead)  AltGr+. ˇ (dead)  Shift+AltGr+. ˙ (dead)
+//   AltGr+, ^ (dead)  Shift+AltGr+, ð  AltGr+. ˇ (dead)  Shift+AltGr+. ˙ (dead)
 // á é ñ etc. remain reachable through the dead keys (' then a, ~ then n).
 
 default partial alphanumeric_keys
@@ -29,9 +29,10 @@ xkb_symbols "basic" {
     key <AB04> { [ v, V, ae,       AE       ] };
     key <AB05> { [ b, B, oslash,   Oslash   ] };
 
-    // AltGr+, gives a dead circumflex (same as Shift+6), replacing ç/Ç.
+    // AltGr+, gives a dead circumflex (same as Shift+6), replacing ç;
+    // Shift+AltGr+, gives ð, displaced from AltGr+d by đ.
     // AltGr+. gives a dead caron and Shift+AltGr+. a dead dot above
     // (us(intl) has these the other way round).
-    key <AB08> { [ comma,  less,    dead_circumflex, dead_circumflex ] };
+    key <AB08> { [ comma,  less,    dead_circumflex, eth             ] };
     key <AB09> { [ period, greater, dead_caron,      dead_abovedot   ] };
 };

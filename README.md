@@ -47,13 +47,14 @@ us(intl) leaves empty:
 | Key             | us(intl)        | This layout              |
 |-----------------|-----------------|--------------------------|
 | AltGr+`,`       | ç               | **dead circumflex** (ˆ)  |
-| Shift+AltGr+`,` | Ç               | **dead circumflex** (ˆ)  |
+| Shift+AltGr+`,` | Ç               | **ð**                    |
 | AltGr+`.`       | dead dot above (˙) | **dead caron** (ˇ)    |
 | Shift+AltGr+`.` | dead caron (ˇ)  | **dead dot above** (˙)   |
 
 The caron moves to the unshifted position because Czech and Slovak use it far
 more than any language uses the dot above. AltGr+`,` gives a second circumflex
-next to it, the same as Shift+`6`.
+next to it, the same as Shift+`6`. Shift+AltGr+`,` takes the ð that đ pushed
+off AltGr+`d`.
 
 ### What you lose
 
@@ -65,7 +66,8 @@ keys:
 | á é       | `'` then the letter                           |
 | ñ         | `~` then `n`                                  |
 | ç Ç       | Shift+AltGr+`5` (dead cedilla) then `c` / `C` |
-| ð Ð       | not available                                 |
+| ð         | Shift+AltGr+`,`                               |
+| Ð         | not available                                 |
 | ·         | not available                                 |
 | dead stroke (ħ, ƶ, …) | not available                     |
 
