@@ -7,7 +7,6 @@ arch=('any')
 url='https://github.com/draumaz/xkb-usintl-slavic'
 license=('MIT')
 depends=('libxkbcommon>=1.11')
-provides=('xkb-uspl')
 conflicts=('xkb-uspl')
 replaces=('xkb-uspl')
 source=('usintl-slavic' 'evdev.xml')
