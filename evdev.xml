@@ -4,12 +4,17 @@
   <layoutList>
     <layout>
       <configItem>
-        <name>uspl</name>
+        <name>usintl-slavic</name>
         <shortDescription>us</shortDescription>
-        <description>English (US, intl., with dead keys, Polish)</description>
+        <description>English (US, intl., with dead keys, Slavic)</description>
         <languageList>
           <iso639Id>eng</iso639Id>
           <iso639Id>pol</iso639Id>
+          <iso639Id>ces</iso639Id>
+          <iso639Id>slk</iso639Id>
+          <iso639Id>slv</iso639Id>
+          <iso639Id>lit</iso639Id>
+          <iso639Id>lav</iso639Id>
         </languageList>
       </configItem>
     </layout>

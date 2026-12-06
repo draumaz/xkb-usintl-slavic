@@ -107,14 +107,14 @@ makepkg -si
 ### Other distributions
 
 ```sh
-sudo install -Dm644 uspl      /usr/share/xkeyboard-config.d/uspl/symbols/uspl
-sudo install -Dm644 evdev.xml /usr/share/xkeyboard-config.d/uspl/rules/evdev.xml
+sudo install -Dm644 usintl-slavic /usr/share/xkeyboard-config.d/usintl-slavic/symbols/usintl-slavic
+sudo install -Dm644 evdev.xml     /usr/share/xkeyboard-config.d/usintl-slavic/rules/evdev.xml
 ```
 
 ### Selecting it
 
-Choose **English (US, intl., with dead keys, Polish)** in your desktop's
-keyboard settings, or set the XKB layout to `uspl` in your compositor's config.
+Choose **English (US, intl., with dead keys, Slavic)** in your desktop's
+keyboard settings, or set the XKB layout to `usintl-slavic` in your compositor's config.
 
 On KDE Plasma (Wayland), to apply changes after reinstalling without logging
 out:
@@ -126,8 +126,8 @@ dbus-send --session --type=signal /Layouts org.kde.keyboard.reloadConfig
 To check the keymap compiles before installing:
 
 ```sh
-mkdir -p /tmp/xkbtest/symbols && cp uspl /tmp/xkbtest/symbols/
-xkbcli compile-keymap --include /tmp/xkbtest --include-defaults --layout uspl
+mkdir -p /tmp/xkbtest/symbols && cp usintl-slavic /tmp/xkbtest/symbols/
+xkbcli compile-keymap --include /tmp/xkbtest --include-defaults --layout usintl-slavic
 ```
 
 ## License
