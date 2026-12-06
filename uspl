@@ -1,0 +1,35 @@
+// English (US, intl., with dead keys) + Polish diacritics.
+// Polish letters sit where the Polish "programmer" layout puts them:
+//   AltGr+a ą  AltGr+c ć  AltGr+e ę  AltGr+l ł  AltGr+n ń
+//   AltGr+o ó  AltGr+s ś  AltGr+x ź  AltGr+z ż   (Shift+AltGr = capitals)
+// us(intl) symbols displaced by these are moved to free AltGr slots:
+//   AltGr+g ß/§  AltGr+h ©/¢  AltGr+v æ/Æ  AltGr+b ø/Ø
+//   AltGr+, ^ (dead)  AltGr+. ˇ (dead)  Shift+AltGr+. ˙ (dead)
+// á é ñ etc. remain reachable through the dead keys (' then a, ~ then n).
+
+default partial alphanumeric_keys
+xkb_symbols "basic" {
+    include "us(intl)"
+    name[Group1] = "English (US, intl., with dead keys, Polish)";
+
+    key <AC01> { [ a, A, aogonek,  Aogonek  ] };
+    key <AB03> { [ c, C, cacute,   Cacute   ] };
+    key <AD03> { [ e, E, eogonek,  Eogonek  ] };
+    key <AC09> { [ l, L, lstroke,  Lstroke  ] };
+    key <AB06> { [ n, N, nacute,   Nacute   ] };
+    key <AD09> { [ o, O, oacute,   Oacute   ] };
+    key <AC02> { [ s, S, sacute,   Sacute   ] };
+    key <AB02> { [ x, X, zacute,   Zacute   ] };
+    key <AB01> { [ z, Z, zabovedot, Zabovedot ] };
+
+    key <AC05> { [ g, G, ssharp,   section  ] };
+    key <AC06> { [ h, H, copyright, cent    ] };
+    key <AB04> { [ v, V, ae,       AE       ] };
+    key <AB05> { [ b, B, oslash,   Oslash   ] };
+
+    // AltGr+, gives a dead circumflex (same as Shift+6), replacing ç/Ç.
+    // AltGr+. gives a dead caron and Shift+AltGr+. a dead dot above
+    // (us(intl) has these the other way round).
+    key <AB08> { [ comma,  less,    dead_circumflex, dead_circumflex ] };
+    key <AB09> { [ period, greater, dead_caron,      dead_abovedot   ] };
+};
